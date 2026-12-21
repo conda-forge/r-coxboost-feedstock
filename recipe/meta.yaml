@@ -3,7 +3,7 @@
 
 package:
   name: r-coxboost
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: bedadc1952f81d663f49017ef49783db09ac8277dec55d95586a1137488646d1
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
